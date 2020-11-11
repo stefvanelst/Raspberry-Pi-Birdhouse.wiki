@@ -15,6 +15,12 @@ The Raspberry Pi has it's own battery and solar panel for power.
 
 ## schematic
 
+# installation
+
 ## program
 
-# installation
+## file sharing
+
+## wireless acces point
+
+## script
