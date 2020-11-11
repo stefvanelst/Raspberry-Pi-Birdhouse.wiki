@@ -24,6 +24,8 @@ Explaining the Python program that records videos when the PIR sensor detects mo
 ## file sharing
 Explaining how to install Owncloud.
 
+[Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/File-sharing)
+
 ## wireless acces point
 Explaining how to set up your Raspberry Pi as a wireless acces point.
 
