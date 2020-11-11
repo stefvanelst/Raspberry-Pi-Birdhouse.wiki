@@ -19,13 +19,13 @@ Explaining how to connect the Raspberry Pi camera module and PIR sensor.
 # installation
 
 ## program
-explaining the Python program that records videos when the PIR sensor detects motion.
+Explaining the Python program that records videos when the PIR sensor detects motion.
 
 ## file sharing
-explaining how to install Owncloud.
+Explaining how to install Owncloud.
 
 ## wireless acces point
-explaining how to set up your Raspberry Pi as a wireless acces point.
+Explaining how to set up your Raspberry Pi as a wireless acces point.
 
 ## script
-install everything with a script.
+Install everything with a script.
