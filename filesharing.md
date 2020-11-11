@@ -1,1 +1,0 @@
-https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki
