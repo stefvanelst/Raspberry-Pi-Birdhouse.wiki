@@ -13,25 +13,25 @@ The Raspberry Pi has it's own battery and solar panel for power.
 - PiJuice Portable Power Platform 
 - PiJuice Solar Panel - 12 Watt
 
-## schematic
+## Schematic
 Explaining how to connect the Raspberry Pi camera module and PIR sensor.
 
 [Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Schematic)
 
-# installation
+# Installation
 
-## program
+## Program
 Explaining the Python program that records videos when the PIR sensor detects motion.
 
 [Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Program)
 
-## file sharing
+## File sharing
 Explaining how to install Owncloud.
 
 [Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/File-sharing)
 
-## wireless acces point
+## Wireless acces point
 Explaining how to set up your Raspberry Pi as a wireless acces point.
 
-## script
+## Script
 Install everything with a script.
