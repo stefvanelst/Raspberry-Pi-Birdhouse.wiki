@@ -16,10 +16,14 @@ The Raspberry Pi has it's own battery and solar panel for power.
 ## schematic
 Explaining how to connect the Raspberry Pi camera module and PIR sensor.
 
+[Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Schematic)
+
 # installation
 
 ## program
 Explaining the Python program that records videos when the PIR sensor detects motion.
+
+[Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Program)
 
 ## file sharing
 Explaining how to install Owncloud.
