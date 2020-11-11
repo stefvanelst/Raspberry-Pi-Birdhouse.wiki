@@ -4,3 +4,5 @@ ownCloud is a free software with a server part and several client parts. The goa
 
 
 Click here to install ownCloud on your Raspberry Pi: https://www.avoiderrors.com/install-owncloud-on-raspberry-pi-4-2/
+
+https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki
