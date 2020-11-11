@@ -37,3 +37,5 @@ Explaining how to set up your Raspberry Pi as a wireless acces point.
 
 ## Script
 Install everything with a script.
+
+[Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Script)
