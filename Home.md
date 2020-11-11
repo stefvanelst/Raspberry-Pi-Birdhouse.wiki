@@ -33,5 +33,7 @@ Explaining how to install Owncloud.
 ## Wireless acces point
 Explaining how to set up your Raspberry Pi as a wireless acces point.
 
+[Click here](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/wiki/Wireless-acces-point)
+
 ## Script
 Install everything with a script.
