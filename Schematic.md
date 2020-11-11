@@ -1,0 +1,1 @@
+![](https://github.com/stefvanelst/Raspberry-Pi-Birdhouse/blob/main/connect-camera.gif)
